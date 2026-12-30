@@ -493,6 +493,7 @@ export default function(hljs) {
         match: IDENT_RE + regex.lookahead(':'),
       },
       FUNCTION_VARIABLE,
+      { match: /\+\+|--/, skip: true }, // a slash after a postfix operator is division
       { // "value" container
         begin: VALUE_START_RE,
         keywords: 'return throw case',

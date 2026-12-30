@@ -3,3 +3,5 @@
 foo = <span class="hljs-number">2</span> / <span class="hljs-number">2</span> + <span class="hljs-number">2</span> / <span class="hljs-number">2</span>;
 foo = <span class="hljs-regexp">/ 2 + 2 /</span>;
 b = a++ / <span class="hljs-number">2</span>;
+c = a++ / <span class="hljs-number">2</span> + b-- / <span class="hljs-number">2</span>;
+d = a++ + <span class="hljs-regexp">/b/</span>.<span class="hljs-property">source</span>;
